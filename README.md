@@ -1,12 +1,14 @@
 Электронное приложение к курсовой работе
+
 «Модель шаблона шлюза приложения со схемой агрегирования на шлюзе и схемой разгрузки шлюза»
 
-gw_sim.py            дискретно-событийная модель на Python
-results/             результаты серий (res_*.json): [среднее, полуширина 95 % ДИ]
-figures/             рисунки отчёта
-
+- `gw_sim.py` — дискретно-событийная модель на Python
+- `results/` — результаты серий
+- `figures/` — графики
+  
 Запуск:
-  python gw_sim.py control   контрольные расчёты
-  python gw_sim.py verify    верификация
-  python gw_sim.py plot      только графики (по готовым res_*.json)
-  python gw_sim.py all       все серии и графики
+
+    python gw_sim.py control   контрольные расчёты
+    python gw_sim.py verify    верификация
+    python gw_sim.py plot      только графики (по готовым res_*.json)
+    python gw_sim.py all       все серии и графики
